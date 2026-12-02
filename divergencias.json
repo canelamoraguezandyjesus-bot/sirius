@@ -1,14 +1,5 @@
 {
-  "divergencias": [
-    {
-      "incidencia": 705,
-      "motivo": "WI-20261202-070407: el motor está en estado=active fase=preparar y la incidencia proyecta estado=planned fase=preparar; no hay camino hacia delante, no se toca nada",
-      "pasadas": 1,
-      "primera_vez": "2026-12-02T07:04:35.187080+00:00",
-      "ultima_vez": "2026-12-02T07:04:35.187080+00:00",
-      "work_id": "WI-20261202-070407"
-    }
-  ],
+  "divergencias": [],
   "pasada": {
     "interrumpida": false,
     "perdida_posible": false,
