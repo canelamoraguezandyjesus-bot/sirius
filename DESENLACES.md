@@ -1,6 +1,6 @@
 # Desenlaces del motor de Sirius
 
-> **Generado por `uv run sirius-memoria desenlaces`** a partir de `diario.jsonl` y `diario-despacho.jsonl` y `divergencias.json`: 687 sucesos, el último el 2027-01-01 17:37 UTC. Lo escribe el motor en la rama
+> **Generado por `uv run sirius-memoria desenlaces`** a partir de `diario.jsonl` y `diario-despacho.jsonl` y `divergencias.json`: 688 sucesos, el último el 2027-01-01 17:37 UTC. Lo escribe el motor en la rama
 > `estado-del-motor` tras cada reflejo (ADR-171). **El diario manda**: si un documento
 > dice otra cosa sobre un encargo, vale esto.
 
@@ -8,23 +8,20 @@
 
 | Estado | Encargos |
 |---|---|
-| active | 1 |
 | cancelled | 28 |
 | delivered | 60 |
-| failed_safely | 2 |
+| failed_safely | 3 |
 | needs_decision | 4 |
 
 ## Divergencias que el reflector aparta para una persona
 
-| Encargo | Incidencia | Motivo | Vista por primera vez | Última pasada | Pasadas | Días parado |
-|---|---|---|---|---|---|---|
-| WI-20270101-173705 | [#706](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/706) | WI-20270101-173705: el motor está en estado=active fase=preparar y la incidencia proyecta estado=planned fase=preparar; no hay camino hacia delante, no se toca nada | 2027-01-01 17:37 UTC | 2027-01-01 17:37 UTC | 1 | 0 |
+Ninguna: la última pasada completa del reflector no apartó ninguna (si la hubiera, estaría en `divergencias.json`, junto al diario).
 
 ## Los encargos, del más reciente al más antiguo
 
 | Encargo | Clase | Estado / fase | Creado | Último suceso | Objetivo | Evidencia |
 |---|---|---|---|---|---|---|
-| WI-20270101-173705 | documentacion | active / preparar | 2027-01-01 17:37 UTC | 2027-01-01 17:37 UTC | Documenta en docs/audits/SIRIUS_MINA_APRENDIZAJE_OPERATIVO_2026-12.md la edicion de la mina de aprendizaje… | [#706](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/706) |
+| WI-20270101-173705 | documentacion | failed_safely / preparar | 2027-01-01 17:37 UTC | 2027-01-01 17:37 UTC | Documenta en docs/audits/SIRIUS_MINA_APRENDIZAJE_OPERATIVO_2026-12.md la edicion de la mina de aprendizaje… | [#706](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/706), [run](https://github.com/canelamoraguezandyjesus-bot/sirius/actions/runs/53174398211/attempts/1) |
 | WI-20261202-070407 | documentacion | failed_safely / ejecutar | 2026-12-02 07:04 UTC | 2026-12-02 07:05 UTC | Documenta en docs/audits/SIRIUS_MINA_APRENDIZAJE_OPERATIVO_2026-11.md la edicion de la mina de aprendizaje… | [#705](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/705), [run](https://github.com/canelamoraguezandyjesus-bot/sirius/actions/runs/46829646595/attempts/1) |
 | WI-20261101-160908 | documentacion | failed_safely / ejecutar | 2026-11-01 16:09 UTC | 2026-11-01 16:10 UTC | Documenta en docs/audits/SIRIUS_MINA_APRENDIZAJE_OPERATIVO_2026-10.md la edicion de la mina de aprendizaje… | [#704](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/704), [run](https://github.com/canelamoraguezandyjesus-bot/sirius/actions/runs/41324833360/attempts/1) |
 | WI-20261001-163302 | documentacion | cancelled / ejecutar | 2026-10-01 16:33 UTC | 2026-10-06 01:19 UTC | Documenta en docs/audits/SIRIUS_MINA_APRENDIZAJE_OPERATIVO_2026-09.md la edicion de la mina de aprendizaje… | [#677](https://github.com/canelamoraguezandyjesus-bot/sirius/issues/677), [run](https://github.com/canelamoraguezandyjesus-bot/sirius/actions/runs/36892843074/attempts/1) |
